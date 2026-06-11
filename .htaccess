@@ -1,0 +1,7 @@
+# Serve .html files as plain HTML, not PHP
+<FilesMatch "\.html$">
+    SetHandler default-handler
+</FilesMatch>
+
+# Don't inherit WordPress rewrites
+RewriteEngine Off
