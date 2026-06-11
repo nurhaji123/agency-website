@@ -3,3 +3,9 @@ forms/config.php
 
 # Development/temp pages
 temp-*.html
+
+# IDE/tool config
+.claude/
+
+# PDFs and misc files
+*.pdf
